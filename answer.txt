@@ -1,0 +1,7 @@
+- Câu lệnh cài đặt user name:
+git config user.name "Hoang"
+
+- Câu lệnh cài đặt email:
+git config user.email "nguyentanlehoang98@gmail.com"
+
+- Set up lại name: git config user.name "PW - Hoang"
