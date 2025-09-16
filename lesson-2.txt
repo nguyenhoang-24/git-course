@@ -1,0 +1,13 @@
+//1
+git init                    -       Dùng để khởi tạo một repository Git mới trong thư mục hiện tại
+git add <file_name>         -       Đánh dấu file này sẵn sàng để commit
+git add .                   -       Đánh dấu toàn bộ file sẵn sàng để commit
+git commit -m “message”     -       Commit thay đổi ở staging area vào repository
+
+//2
+Tạo 3 file: file1, file2, file3
+git init                    -       Khởi tạo repo
+git commit -m”init project” -       Không có gì thay đổi
+git add file1               -       Add file1 vào staging area
+git commit -m”add file1”    -       Commit file1 từ staging lên repo
+git commit -m”add file”     -       Không có gì thay đổi
